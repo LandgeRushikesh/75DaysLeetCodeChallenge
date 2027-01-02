@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0997-find-the-town-judge](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/0567-permutation-in-string/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/LandgeRushikesh/75DaysLeetCodeChallenge/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
